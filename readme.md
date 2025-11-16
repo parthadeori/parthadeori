@@ -40,4 +40,6 @@ Time-series forecasting using classical models.
 ## 📬 Contact  
 📧 parthadeori13@proton.me
 
+🌐 https://partha.space
+
 📄 [Resume](#)  
